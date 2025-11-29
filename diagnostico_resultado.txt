@@ -1,0 +1,27 @@
+DIAGNOSTICO DE RUTAS
+============================================================
+
+1. Unidades disponibles:
+   [C:] Disponible
+   [G:] Disponible
+   [H:] Disponible
+
+2. Buscando 'Mi unidad':
+   ENCONTRADA en G:\Mi unidad
+   Carpetas dentro: ['Doctorados', 'desktop.ini']
+   ENCONTRADA en H:\Mi unidad
+   Carpetas dentro: ['Doctorados', 'desktop.ini']
+
+3. Verificando rutas especificas:
+   [DB_General] SI existe en: G:\Mi unidad\Doctorados\DB_General\Universidad
+      Archivos PDF encontrados: 8
+   [DB_General2] SI existe en: H:\Mi unidad\Doctorados\DB_General2\Universidad
+      Archivos PDF encontrados: 7
+   [Oficios] NO existe en ninguna unidad
+
+4. Resultado de encontrar_rutas_drive():
+   ruta_doctorados:  G:\Mi unidad\Doctorados\DB_General\Universidad
+   ruta_oficios:     None
+   ruta_doctorados2: H:\Mi unidad\Doctorados\DB_General2\Universidad
+
+============================================================
